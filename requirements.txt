@@ -1,0 +1,7 @@
+# Packages Binder installs to run the dashboard (Python version is in runtime.txt)
+numpy>=1.26,<3
+pandas>=2.1,<4
+matplotlib>=3.8,<4
+ipywidgets>=8.1,<9
+ipykernel>=6.29
+voila>=0.5.7,<0.6

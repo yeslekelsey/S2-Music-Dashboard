@@ -1,0 +1,4 @@
+# Jupyter scratch files
+.ipynb_checkpoints/
+.virtual_documents/
+__pycache__/
